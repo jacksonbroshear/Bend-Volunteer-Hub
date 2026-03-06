@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bend Volunteer Hub</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        'warm-white': '#F9F9F7',
+                        'olive-dark': '#4A4A3A',
+                        'olive-hover': '#3A3A2A',
+                        'text-primary': '#1C1C1C',
+                        'text-secondary': '#555555',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #F9F9F7;
+            color: #1C1C1C;
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="min-h-screen flex flex-col">
+        <!-- Header -->
+        <header class="py-6 px-6 md:px-12 flex items-center justify-between border-b border-black/5">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-olive-dark rounded-full flex items-center justify-center text-white font-serif text-xl pt-1">
+                    B
+                </div>
+                <span class="font-serif text-xl tracking-wide text-olive-dark font-semibold">Bend Volunteer Hub</span>
+            </div>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-text-secondary">
+                <a href="#" class="hover:text-olive-dark transition-colors">Opportunities</a>
+                <a href="#" class="hover:text-olive-dark transition-colors">Organizations</a>
+                <a href="#" class="hover:text-olive-dark transition-colors">About</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <button class="p-2 text-text-secondary hover:text-olive-dark transition-colors">
+                    <i data-lucide="search" class="w-5 h-5"></i>
+                </button>
+                <button class="bg-olive-dark text-white px-5 py-2.5 rounded-full text-sm font-medium hover:bg-olive-hover transition-colors">
+                    For Organizations
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-grow px-6 md:px-12 py-16 max-w-7xl mx-auto w-full">
+            <!-- Hero Section -->
+            <div class="text-center mb-16 max-w-3xl mx-auto">
+                <h1 class="text-4xl md:text-5xl text-olive-dark mb-6">Current Opportunities</h1>
+                <p class="text-lg text-text-secondary leading-relaxed">
+                    Browse active volunteer needs from trusted organizations across Bend and Central Oregon.
+                </p>
+            </div>
+
+            <!-- Opportunities Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Card 1: Humane Society -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-black/5 flex flex-col h-full hover:shadow-md transition-shadow duration-300">
+                    <!-- Card Header -->
+                    <div class="mb-4">
+                        <span class="inline-block bg-[#E8E6E1] text-olive-dark text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                            Animals
+                        </span>
+                        <h2 class="text-xl text-olive-dark font-serif font-medium mb-2 leading-tight">
+                            Humane Society of Central Oregon
+                        </h2>
+                        <div class="flex items-start gap-2 text-text-secondary text-sm mb-4">
+                            <i data-lucide="map-pin" class="w-4 h-4 mt-0.5 shrink-0"></i>
+                            <span>61170 SE 27th St, Bend, OR 97702</span>
+                        </div>
+                        <p class="text-text-secondary text-sm leading-relaxed line-clamp-3">
+                            The Humane Society of Central Oregon provides shelter and care for companion animals while promoting responsible pet stewardship.
+                        </p>
+                    </div>
+
+                    <!-- Upcoming Shifts -->
+                    <div class="mt-auto">
+                        <h3 class="text-xs font-semibold text-text-secondary uppercase tracking-wider mb-3">
+                            Upcoming Shifts
+                        </h3>
+                        <div class="space-y-2 mb-6">
+                            <div class="bg-[#F9F9F7] rounded-lg p-3 flex items-center justify-between text-xs text-text-secondary">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                                    <span class="font-medium text-olive-dark">May 23, 2024</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                    <span>09:00 - 12:00</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                                    <span>4 spots</span>
+                                </div>
+                            </div>
+                            <div class="bg-[#F9F9F7] rounded-lg p-3 flex items-center justify-between text-xs text-text-secondary">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                                    <span class="font-medium text-olive-dark">May 26, 2024</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                    <span>13:00 - 16:00</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                                    <span>2 spots</span>
+                                </div>
+                            </div>
+                            <div class="bg-[#F9F9F7] rounded-lg p-3 flex items-center justify-between text-xs text-text-secondary">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                                    <span class="font-medium text-olive-dark">May 31, 2024</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                    <span>10:30 - 13:30</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                                    <span>5 spots</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="w-full bg-olive-dark text-white py-3 rounded-lg font-medium hover:bg-olive-hover transition-colors">
+                            Sign Up
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: The Giving Plate -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-black/5 flex flex-col h-full hover:shadow-md transition-shadow duration-300">
+                    <!-- Card Header -->
+                    <div class="mb-4">
+                        <span class="inline-block bg-[#E8E6E1] text-olive-dark text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                            Social Services
+                        </span>
+                        <h2 class="text-xl text-olive-dark font-serif font-medium mb-2 leading-tight">
+                            The Giving Plate
+                        </h2>
+                        <div class="flex items-start gap-2 text-text-secondary text-sm mb-4">
+                            <i data-lucide="map-pin" class="w-4 h-4 mt-0.5 shrink-0"></i>
+                            <span>1245 SE 3rd St, Bend, OR 97702</span>
+                        </div>
+                        <p class="text-text-secondary text-sm leading-relaxed line-clamp-3">
+                            The Giving Plate is a non-profit food pantry in Bend that serves the community with a focus on hospitality, dignity, and providing food relief.
+                        </p>
+                    </div>
+
+                    <!-- Upcoming Shifts -->
+                    <div class="mt-auto">
+                        <h3 class="text-xs font-semibold text-text-secondary uppercase tracking-wider mb-3">
+                            Upcoming Shifts
+                        </h3>
+                        <div class="space-y-2 mb-6">
+                            <div class="bg-[#F9F9F7] rounded-lg p-3 flex items-center justify-between text-xs text-text-secondary">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                                    <span class="font-medium text-olive-dark">May 22, 2024</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                    <span>10:00 - 14:00</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                                    <span>8 spots</span>
+                                </div>
+                            </div>
+                            <div class="bg-[#F9F9F7] rounded-lg p-3 flex items-center justify-between text-xs text-text-secondary">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                                    <span class="font-medium text-olive-dark">May 28, 2024</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                    <span>11:00 - 15:00</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                                    <span>6 spots</span>
+                                </div>
+                            </div>
+                            <div class="bg-[#F9F9F7] rounded-lg p-3 flex items-center justify-between text-xs text-text-secondary">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                                    <span class="font-medium text-olive-dark">Jun 3, 2024</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                    <span>08:30 - 12:30</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                                    <span>10 spots</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="w-full bg-olive-dark text-white py-3 rounded-lg font-medium hover:bg-olive-hover transition-colors">
+                            Sign Up
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Deschutes Land Trust -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-black/5 flex flex-col h-full hover:shadow-md transition-shadow duration-300">
+                    <!-- Card Header -->
+                    <div class="mb-4">
+                        <span class="inline-block bg-[#E8E6E1] text-olive-dark text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                            Environment
+                        </span>
+                        <h2 class="text-xl text-olive-dark font-serif font-medium mb-2 leading-tight">
+                            Deschutes Land Trust
+                        </h2>
+                        <div class="flex items-start gap-2 text-text-secondary text-sm mb-4">
+                            <i data-lucide="map-pin" class="w-4 h-4 mt-0.5 shrink-0"></i>
+                            <span>210 NW Irving Ave, Bend, OR 97703</span>
+                        </div>
+                        <p class="text-text-secondary text-sm leading-relaxed line-clamp-3">
+                            Deschutes Land Trust works to conserve and care for the lands and waters that sustain Central Oregon, protecting wildlife habitat and scenic views.
+                        </p>
+                    </div>
+
+                    <!-- Upcoming Shifts -->
+                    <div class="mt-auto">
+                        <h3 class="text-xs font-semibold text-text-secondary uppercase tracking-wider mb-3">
+                            Upcoming Shifts
+                        </h3>
+                        <div class="space-y-2 mb-6">
+                            <div class="bg-[#F9F9F7] rounded-lg p-3 flex items-center justify-between text-xs text-text-secondary">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                                    <span class="font-medium text-olive-dark">May 24, 2024</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                    <span>09:00 - 13:00</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                                    <span>12 spots</span>
+                                </div>
+                            </div>
+                            <div class="bg-[#F9F9F7] rounded-lg p-3 flex items-center justify-between text-xs text-text-secondary">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                                    <span class="font-medium text-olive-dark">May 30, 2024</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                    <span>08:00 - 12:00</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                                    <span>15 spots</span>
+                                </div>
+                            </div>
+                            <div class="bg-[#F9F9F7] rounded-lg p-3 flex items-center justify-between text-xs text-text-secondary">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                                    <span class="font-medium text-olive-dark">Jun 4, 2024</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                    <span>10:00 - 14:00</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                                    <span>8 spots</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="w-full bg-olive-dark text-white py-3 rounded-lg font-medium hover:bg-olive-hover transition-colors">
+                            Sign Up
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Lucide Icons Script -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
